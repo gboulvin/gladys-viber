@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Added
 
 - Viber bot integration: a send-only notification channel (`communication`, cloud): Gladys messages reach the user's Viber account (`contact_schema` receiver id).
@@ -20,4 +22,5 @@ the notes of the version's GitHub Release.
 
 - The template's demonstration devices, weather driver, scene trigger, actions and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-viber/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-viber/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-viber/releases/tag/v1.1.0
