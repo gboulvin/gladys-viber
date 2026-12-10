@@ -1,6 +1,6 @@
 # Viber
 
-Viber-Integration für Gladys Assistant.
+Senden Sie Gladys-Benachrichtigungen und Szenen-Nachrichten über einen Viber-Bot (Cloud-Dienst, nur Senden).
 
 ## Installation
 
@@ -10,12 +10,23 @@ Viber-Integration für Gladys Assistant.
 
 ## Konfiguration
 
-Öffnen Sie den Reiter **Konfiguration** der Integration und füllen Sie die angeforderten Felder aus. Jedes Feld wird direkt auf dem Bildschirm erklärt. Speichern Sie: Die Integration verbindet sich und zeigt ihren Status an.
+1. Erstellen Sie ein Bot-Konto im [Viber-Adminbereich](https://partners.viber.com/account/create-bot-account) und kopieren Sie das **Authentifizierungs-Token**.
+2. Fügen Sie im Tab **Konfiguration** das Token bei **Bot-Token** ein, ändern Sie optional den **Absendernamen** und speichern Sie.
+3. Klicken Sie auf **Verbindung testen**: Der Botname und die Zahl der Abonnenten werden angezeigt.
+4. Geben Sie unter **Mein Konto** Ihre **Viber-Benutzer-ID** ein (die ID, die Viber Ihrem Konto für diesen Bot zuweist). Sie müssen den Bot zuvor in Viber abonniert haben: Ein Bot kann nur seinen Abonnenten schreiben.
+
+Die Integration sendet nur Nachrichten: Sie empfängt nicht, was Sie dem Bot schreiben.
 
 ## Verwendung
 
-Die von der Integration gefundenen Geräte erscheinen in Gladys. Sie können sie zu Ihren Dashboards hinzufügen und in Ihren Szenen verwenden.
+Sobald Ihre ID eingetragen ist, sendet Gladys Ihnen Benachrichtigungen und Chat-Antworten in Viber.
+
+## Szenen und Dashboards
+
+- **Szenen-Aktion „Viber-Nachricht senden"**: sendet einen Text an eine Viber-Benutzer-ID. Ausgaben: `sent` und `message_token`. Szenen-Variablen können in der Nachricht verwendet werden.
+- **Szenen-Auslöser**: keine, die Integration empfängt keine Nachrichten.
+- **Widget „Viber-Bot"**: Verbindungsstatus, Botname und Anzahl der Abonnenten.
 
 ## Hilfe
 
-Eine Frage oder ein Problem? Fragen Sie im [Forum der Gladys-Community](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-viber/issues).
+Eine Frage oder ein Problem? Fragen Sie im [Gladys-Community-Forum](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-viber/issues).

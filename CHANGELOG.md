@@ -12,6 +12,12 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Viber integration, created from the Gladys JavaScript template.
+- Viber bot integration: a send-only notification channel (`communication`, cloud): Gladys messages reach the user's Viber account (`contact_schema` receiver id).
+- Scene action "Send a Viber message", "Test the connection" action and "Viber bot" dashboard widget.
+- Documentation in English, French, German and Spanish, and a cover image.
+
+### Removed
+
+- The template's demonstration devices, weather driver, scene trigger, actions and widget.
 
 [Unreleased]: https://github.com/gboulvin/gladys-viber/commits/main
