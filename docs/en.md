@@ -1,6 +1,6 @@
 # Viber
 
-Viber integration for Gladys Assistant.
+Send Gladys notifications and scene messages through a Viber bot (cloud service, send only).
 
 ## Installation
 
@@ -10,11 +10,22 @@ Viber integration for Gladys Assistant.
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+1. Create a bot account on the [Viber admin panel](https://partners.viber.com/account/create-bot-account) and copy its **authentication token**.
+2. In the **Configuration** tab, paste the token in **Bot token**, optionally change the **Sender name**, then save.
+3. Click **Test the connection**: the bot name and its number of subscribers are displayed.
+4. In **My account**, enter your **Viber user id** (the id Viber gives your account for this bot). You must have subscribed to the bot in Viber first: a bot can only write to its subscribers.
+
+The integration only sends messages: it does not receive what you write to the bot.
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+Once your user id is set, Gladys sends your notifications and chat replies to you in Viber.
+
+## Scenes and dashboards
+
+- **Scene action "Send a Viber message"**: sends a text to a Viber user id. Outputs: `sent` and `message_token`. Variables of the scene can be used in the message.
+- **Scene triggers**: none, the integration does not receive messages.
+- **Widget "Viber bot"**: connection state, bot name and number of subscribers.
 
 ## Help
 
